@@ -1,0 +1,18 @@
+{
+  "$schema": "https://rcade.dev/manifest.schema.json",
+  "name": "live-demo-game",
+  "display_name": "live-demo-game",
+  "description": "live-demo-game",
+  "visibility": "public",
+  "authors": [
+    {
+      "display_name": "Frank (And you?)"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
